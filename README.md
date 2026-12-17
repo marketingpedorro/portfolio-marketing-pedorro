@@ -4,6 +4,8 @@
 
 [Sitio oficial](https://www.marketingpedorro.com/) · [Canal de YouTube](https://www.youtube.com/@marketingpedorro) · [Figma Community · Señor Emprendedor](https://www.figma.com/@sremprendedor) · [Contacto en LinkedIn](https://www.linkedin.com/in/ofertasweb/)
 
+**Redes:** [Instagram · Marketing Pedorro!](https://www.instagram.com/marketingpedorro/) · [TikTok · Ofertas Web](https://www.tiktok.com/@ofertasweb)
+
 ## Cómo funciona el Método Pedorro
 
 | Paso | Pregunta | Con qué salís |
