@@ -36,7 +36,7 @@
 ## Trabajos seleccionados
 
 ### 01 · Método Pedorro: diseño web desde cero
-Un recorrido para decidir el objetivo de una página y probar su estructura en Figma antes de sumar diseño visual. [Abrir el caso C003 en Figma Community](https://www.figma.com/community/file/1715463421094093904). Es una plantilla de demostración independiente; no es el sitio de inscripción.
+Un recorrido para decidir el objetivo de una página y probar su estructura en Figma antes de sumar diseño visual. [Leer el HOW C0X, manual general en Figma Community](https://www.figma.com/community/file/1715463813815709780). [Abrir el caso C003 en Figma Community](https://www.figma.com/community/file/1715463421094093904). Es una plantilla de demostración independiente; no es el sitio de inscripción.
 
 ### 02 · Marketing Pedorro en video
 Historias y explicaciones sobre problemas que un emprendedor reconoce. [Ver el canal y sus publicaciones](https://www.youtube.com/@marketingpedorro).
